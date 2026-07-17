@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Daily News</title>
+</head>
+<body>
+    <img src="https://cdn-1.webcatalog.io/catalog/norfolk-daily-news/norfolk-daily-news-icon-filled-256.png?v=1726210952135">
+
+    <h1>Daily News</h1>
+
+    <hr>
+
+    <button>Home</button>
+    <button>Sports</button>
+    <button>National</button>
+    <button>Football</button>
+
+    <br><br>
+
+    <input type="text" id="news" placeholder="Search News">
+    <button onclick="searchNews()">Search</button>
+
+    <h2>Trending  News</h2>
+
+    <h3>Technology</h3>
+    <p>Artificial Intelligence .</p>
+
+    <h3>Sports</h3>
+    <p>Today ind vs eng odi series.</p>
+
+    <h3>World</h3>
+    <p>jagnnath rath yatra.</p>
+
+    <h2>Latest Updates</h2>
+    <ul>
+        <li>Weather is sunny.</li>
+        <li>New phone launched.</li>
+        <li>Football tournament final in this week.</li>
+    </ul>
+
+    <button onclick="subscribe()">Subscribe</button>
+
+    <script>
+        function searchNews() {
+            var text = document.getElementById("news").value;
+
+            if (text == "") {
+                alert("Enter a news topic.");
+            } else {
+                alert("Searching for " + text);
+            }
+        }
+
+        function subscribe() {
+            alert("You have subscribed.");
+        }
+    </script>
+
+</body>
+</html>
